@@ -88,6 +88,11 @@ span {
     color: var(--primary-color);
     width: 100%;
 }
+.btn-secondary--light {
+    background-color: white;
+    width: 100%;
+    color: var(--primary-color);
+}
 .btn-secondary-light:hover {
     background-color: #D1EBE5;
 }
